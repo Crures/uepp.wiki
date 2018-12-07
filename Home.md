@@ -3,7 +3,7 @@
 * drie - three, killing spree - alle spelers moeten een kaart pakken <td><td>
 * vier - drink wat bier - alle spelers moeten een slok bier nemen <td><td>
 * vijf - five, overdrive! - de volgende pestkaart zal een groter effect hebben <td><td>
-* zes - kies een les - speler kiest categorie / quizmoment <td><td>
+* zes - quiz - één vraag, iedereen kan antwoorden (multiple choice). vraag goed beantwoord = vernietig een jouwer kaarten.
 * zeven - nogmaals geven - speler mag nog een kaart opleggen<td><td>
 * acht - wacht - volgende speler wordt overgeslagen<td><td>
 * negen - misdaad plegen - de actieve speler mag een kaart vragen van een andere speler (alsof het memory is)<td><td>
