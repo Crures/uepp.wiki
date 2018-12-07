@@ -1,7 +1,7 @@
 * aas - Ace, revert the pace - draait de speelrichting
 * twee - twee pakken - de volgende speler moet twee kaarten pakken <td><td>
 * drie - three, killing spree - alle spelers moeten een kaart pakken <td><td>
-* vier - drink wat bier - alle spelers moeten een slok bier nemen <td><td>
+* vier - vier, mortier - een random speler legt vier kaarten af.
 * vijf - five, overdrive! - de volgende pestkaart zal een groter effect hebben <td><td>
 * zes - hop, knolleke Bles! - iedere speler kiest een paard (van max 4), en die racen dan. als je wint, vernietig een jouwer kaarten.
 * zeven - nogmaals geven - speler mag nog een kaart opleggen<td><td>
