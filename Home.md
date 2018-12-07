@@ -1,4 +1,4 @@
-aas - Ace, revert the pace - draait de speelrichting
+aas - Ace, revert the pace - draait de speelrichting <td>
 twee - twee pakken - de volgende speler moet twee kaarten pakken
 drie - three, killing spree - alle spelers moeten een kaart pakken
 vier - drink wat bier - alle spelers moeten een slok bier nemen
